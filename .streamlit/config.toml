@@ -1,7 +1,11 @@
 [theme]
-base = "light"
-primaryColor = "#2563EB"
-backgroundColor = "#F7F8FA"
-secondaryBackgroundColor = "#FFFFFF"
-textColor = "#111827"
-font = "sans serif"
+base = "dark"
+font = "sans-serif"
+baseRadius = "8px"
+showWidgetBorder = true
+primaryColor = "#3B82F6"
+backgroundColor = "#0F1117"
+secondaryBackgroundColor = "#161A23"
+textColor = "#E2E8F0"
+borderColor = "#2A3142"
+linkColor = "#60A5FA"

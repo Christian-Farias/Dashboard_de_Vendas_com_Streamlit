@@ -31,7 +31,7 @@ A análise considera diferentes dimensões comerciais, como produtos, categorias
 
 A aplicação está disponível online por meio do Streamlit Cloud.
 
-**[Acessar Dashboard](https://dashboardvends.streamlit.app/)**
+**[Acessar Dashboard](https://dashvendasprojeto.streamlit.app)**
 
 ## Funcionalidades
 

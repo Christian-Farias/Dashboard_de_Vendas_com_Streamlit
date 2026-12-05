@@ -20,8 +20,6 @@ A análise considera diferentes dimensões comerciais, como produtos, categorias
 <div align="center">
   <img src="img_dashboard1.png" width="100%" alt="Visão geral do dashboard"/>
   <br/><br/>
-  <img src="img_dashboard2.png" width="100%" alt="Análise Performance Comercial"/>
-  <br/><br/>
   <img src="img_dashboard3.png" width="100%" alt="Visualização Exploração de Dados"/>
 </div>
 

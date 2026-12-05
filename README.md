@@ -20,9 +20,9 @@ A análise considera diferentes dimensões comerciais, como produtos, categorias
 <div align="center">
   <img src="img_dashboard1.png" width="100%" alt="Visão geral do dashboard"/>
   <br/><br/>
-  <img src="img_dashboard2.png" width="100%" alt="Análise de vendas"/>
+  <img src="img_dashboard2.png" width="100%" alt="Análise Performance Comercial"/>
   <br/><br/>
-  <img src="img_dashboard3.png" width="100%" alt="Visualização de indicadores comerciais"/>
+  <img src="img_dashboard3.png" width="100%" alt="Visualização Exploração de Dados"/>
 </div>
 
 <sub>*Observação: as capturas acima ilustram uma versão anterior da interface em tema claro; a versão atual do `app.py` utiliza tema escuro nativo, campos separados de data inicial/final e nomenclatura atualizada dos indicadores.*</sub>
